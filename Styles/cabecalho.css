@@ -1,0 +1,55 @@
+.cabecalho {
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    font-size: 12px;
+    justify-content: space-between;
+    top: 2em;
+}
+
+a {
+  background-color: transparent;
+  cursor: pointer;
+  line-height: 1.5;
+  text-decoration: none;
+  text-transform: uppercase;
+  border: 0;
+  padding: 1rem;
+}
+
+a:before {
+  background-color: var(--teste1);
+  content: "";
+  display: inline-block;
+  height: 1px;
+  margin-right: 10px;
+  transition: all .42s cubic-bezier(.25,.8,.25,1);
+  width: 0;
+}
+
+a:hover:before {
+  background-color: var(--fonte-cor1);
+  width: 3rem;
+}
+
+.cabecalho__menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cabecalho__btn {
+    font-family: var(--fonte-primeira);
+    color: var(--fonte-cor1);
+    font-weight: 700;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+@media screen and (min-width: 1024px) {
+    .cabecalho__btn {
+        margin-inline: 2em;
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,26 @@
+@import url(/Styles/cabecalho.css);
+@import url(/Styles/inicial.css);
+@import url(/Styles/projetos.css);
+@import url(/Styles/contato.css);
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --fonte-primeira:"Montserrat", sans-serif;
+    --fonte-cor1: #000000;
+    --fonte-cor2: #fff;
+    --cor-roxo1: #c084fc;
+    --cor-roxo2: #a855f7;
+    --cor-roxo3: #9333ea;
+    --cor-bg1: #e6e6e6;
+    --cor-bg2: #f2f2f2;
+}
